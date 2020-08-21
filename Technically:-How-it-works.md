@@ -4,10 +4,10 @@ MVC pattern View > controller > Model
 ![](https://miro.medium.com/proxy/0*Qf1s2lG86MjX-Zcv.jpg)
 
 
-* User interacts with front end MVC > view
+* User interacts with front end MVC > controller
 
-* View interacts controller MVC View(user) > controller 
+* controller interacts model MVC controller > model
 
-* Controller will interact with Model controller > model
+* Model return data to the controller  model > controller
 
-* Model will update the view circle continues
+* Controller will update the view with data from model  model > View
