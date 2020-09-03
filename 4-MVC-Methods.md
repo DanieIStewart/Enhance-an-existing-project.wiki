@@ -1,1 +1,0 @@
-The methods used in the MVC architecture for my todo app
